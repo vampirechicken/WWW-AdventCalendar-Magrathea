@@ -99,3 +99,12 @@
 - CHANGELOG.md: updated
 - articles/templates/2025/article.pod.tmpl - replaced 2025 with template var
 - articles/templates/2026/article.pod.tmpl - commented most of the page for expediency
+
+## 2026-12-02 - Len Jaffe - lenjaffe@jaffesystems.com
+### feature/advent-2027
+- CHANGELOG.md: updated
+- mkadvent.sh: updated perl version to 5.42.2 
+- articles/templates/2026/article.pod.tmpl: added ai slop; uncommented 2026 calendars
+- articles/templates/2027/article.pod.tmpl: created
+- articles/templates/2027/advent.ini.tmpl: created
+- makefile/makefile.2027: created
