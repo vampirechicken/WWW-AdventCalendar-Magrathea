@@ -28,7 +28,7 @@ export PERLBREW_ROOT=/home/len/perl5/perlbrew
 export PERLBREW_HOME=/home/len/.perlbrew
 . ${PERLBREW_ROOT}/etc/bashrc
 
-export PB_DEFAULT_VERSION=5.42.0
+export PB_DEFAULT_VERSION=5.42.2
 perlbrew use ${PB_VERSION-$PB_DEFAULT_VERSION}
 
 RUNDIR=/home/len/AdventPlanet/WWW-AdventCalendar-Magrathea
@@ -89,7 +89,6 @@ else   # year is numeric - let us proceed
     fi
   fi
 
-
   if [[ ! -z ${MAGRATHEA_ROOT} ]]; then 
     cd "${MAGRATHEA_ROOT}"
   fi
@@ -117,6 +116,7 @@ else   # year is numeric - let us proceed
 
     INFO "Generate $YEAR"
     ${ADVCAL} -c ${CONFIGDIR}/advent.ini --article-dir ${ARTICLE_DIR} --out ${OUTDIR}  --year-links --share-dir share
+
     mkdir -p ${HTML_ROOT}
     cp -r ${OUTDIR}/* ${HTML_ROOT}
     make -f makefiles/makefile.main
